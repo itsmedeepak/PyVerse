@@ -1,0 +1,18 @@
+# calculadora_gorjeta_debora.py
+# Script simples que calcula o valor total da conta com gorjeta.
+# Feito por Débora Martins para o Hacktoberfest 2025 🎃
+
+print("=== Calculadora de Gorjeta ===")
+
+# Entrada de dados
+valor_conta = float(input("Digite o valor da conta (R$): "))
+porcentagem = float(input("Digite a porcentagem da gorjeta (%): "))
+
+# Cálculo da gorjeta e total
+gorjeta = (valor_conta * porcentagem) / 100
+total = valor_conta + gorjeta
+
+# Saída formatada
+print(f"\n💰 Valor da conta: R${valor_conta:.2f}")
+print(f"💸 Gorjeta ({porcentagem}%): R${gorjeta:.2f}")
+print(f"✅ Total a pagar: R${total:.2f}")
