@@ -1,5 +1,7 @@
 # 🚀 PyVerse – Hacktoberfest 2025
 
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest-2025-blueviolet?style=for-the-badge)
+
 **PyVerse is a beginner-friendly project to help you get started with **[**Hacktoberfest 2025**](https://hacktoberfest.com/)**.**\
 If you don’t know where to start, feel free to watch the videos linked below, and read the contribution rules.\
 Happy Learning 💙 and Happy Contributing 🎉 !!
